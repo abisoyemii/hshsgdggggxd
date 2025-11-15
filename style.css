@@ -1,0 +1,224 @@
+* {
+        background-color: rgb(59, 50, 50);
+
+}
+.con {
+    display: flex;
+    height: 95vh;
+    background-color: rgb(37, 16, 16);
+    margin-top: 40px;
+    width: 95%;
+    margin-left: 40px;
+    border-radius: 15px;
+}
+.second {
+     background-color: rgb(37, 16, 16);
+     width: 100%;
+     display: flex;
+     border-radius: 10px;
+  
+}
+.sidebar {
+    background-image: url("./image/pexels-valeriya-1961778.jpg");
+    object-fit: cover;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 1);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 520px; 
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border-radius: 15px;
+}
+.main {
+background-color: rgb(37, 16, 16);
+ margin-right: 20px;
+padding-left: 80px;
+
+}
+h1 {
+    display: flex;
+    background-color: rgb(37, 16, 16);
+    color: white;
+    font-size: 2.9rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.already {
+ background-color: rgb(37, 16, 16);
+ font-family: Arial, Helvetica, sans-serif;
+ font-size: 1.2rem;
+ color: rgb(231, 226, 226);
+
+}
+.first-link {
+ background-color: rgb(37, 16, 16);
+color: rgb(211, 16, 49);
+
+}
+.form {
+   background-color: rgb(37, 16, 16);
+  
+}
+.filter {
+    z-index: -1;
+}
+.names {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+    color: white;
+    padding: 9px ;
+    
+}
+.last-names {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+    color: white;
+    margin-left: 10px;
+    padding: 9px 
+    
+}
+.email {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+    background-color: rgb(26, 5, 5);
+    color: white;
+    padding: 9px 232px 9px 15px;
+    margin-top: 12px;
+}
+.password {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 4px;
+    color: white;
+    padding: 9px 232px 9px 15px;
+    margin-top: 12px;   
+}
+.terms {
+    background-color: rgb(37, 16, 16);
+    color: rgb(211, 16, 49);
+    display: flex;
+    margin-top: 25px;
+   
+}
+.agree {
+ background-color: rgb(37, 16, 16);
+ color: white;
+ margin-top: 25px;
+
+
+}
+
+.check {
+    margin-top: 12px;
+}
+.checkbox {
+    display: flex;
+    background-color: rgb(37, 16, 16);
+
+}
+.button {
+background-color: rgb(211, 16, 49);
+font-family: Arial, Helvetica, sans-serif;
+padding: 12px 150px;
+font-size: 1rem;
+font-weight: bold;
+color: white;
+border-radius: 4px;
+border: none;
+cursor: pointer;
+
+}
+.button:hover {
+    color: rgb(211, 16, 49);
+    background-color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+
+}
+.soy {
+    width: 140px;
+}
+.left-button {
+    margin-left: 380px;
+    padding: 17px 30px;
+    margin-top: -20px;
+    font-size: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 40px;
+    background-color: rgb(117, 63, 72);
+    color: white;
+    border-color: rgb(117, 63, 72);
+    border-bottom: rgb(117, 63, 72);
+}
+.divider {
+background-color: rgb(37, 16, 16);
+color: gray;
+text-align: center;
+font-size: 14px;
+margin-top: 20px;
+}
+.divider ::before,
+.divider ::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid black;
+}
+.divider :not(:empty)::before {
+    margin-right: 10px;
+}
+.divider :not(:empty)::after {
+    margin-left: 10px;
+}
+#google {
+    width: 18px;
+    background-color: rgb(37, 16, 16);
+    object-fit: cover;
+    height: 15px;
+    margin-bottom: 20px;
+}
+.down-button {
+ padding: 1px 60px 1px 40px;
+ background-color: rgb(37, 16, 16);
+ margin-top: 30px;
+ display: flex;
+ border-color: none;
+ border-radius: 9px;
+ border-color: rgb(196, 176, 176);
+
+}
+.h4 {
+    font-size: 20px;
+    background-color: transparent;
+     color: white;
+    margin-left: 10px;
+    margin-top: -1px;       `````
+}
+.button-div {
+    display: flex;
+    padding-top: 10px;
+    background-color: rgb(37, 16, 16);
+   
+}
+.div-button {
+    display: flex;
+    background-color: rgb(37, 16, 16);
+    gap: 20px;
+}
+#capturing {
+    background-color: transparent;
+    font-size: 27px;
+    position: absolute;
+    top: 80%;
+    left: 20%;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
